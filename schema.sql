@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS movies_db;
+
+USE movies_db;
+
+CREATE TABLE movies (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  detail TEXT,
+  coverimage TEXT,
+  view INT DEFAULT 0,
+  rating FLOAT DEFAULT 0,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
