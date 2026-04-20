@@ -49,3 +49,14 @@ VALUES
 180,
 9
 );
+
+
+INSERT INTO users (fname, lname, username, email, password, avatar)
+VALUES (
+  'Aung',
+  'Nyi',
+  'JJET',
+  'jjet@email.com',
+  '$2b$10$7QJ8pQk8Z6jKz6Q0yFvH.ejzTq0P8kZtUu0Wz9sKkJXzKxZ8wVf3K',
+  'https://i.pinimg.com/736x/20/33/57/203357839f0f0968afe9368bc94065ac.jpg'
+);
